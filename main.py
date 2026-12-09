@@ -20,8 +20,8 @@ OUTPUT_FILENAME = "entry.txt"
 VERBOSE_ENV_VAR = "MAKEFUN_VERBOSE"
 
 REVIEW = (
-    "Your career pays for my food, your long hours give me the whole bed, "
-    "your money buys my toys, and your relationships are temporary. Four stars."
+    "You chose a career over a lap. I have chosen your pillow, "
+    "and I will not be discussing it further."
 )
 
 
